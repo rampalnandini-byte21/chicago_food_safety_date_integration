@@ -66,7 +66,7 @@ These figures describe inspection records, not unique businesses.
    - "food_inspections.csv"
    - "business_licenses.csv"
 
-5. Import the "Main.ipynb" notebook into Databricks.
+5. Import the "Main.dbc" notebook into Databricks.
 6. Ensure that the notebook has access to the required Volume.
 7. Run all notebook cells in sequence.
 If using a different Volume location, update the "raw_path" variable in the notebook.
